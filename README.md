@@ -18,9 +18,4 @@ Currently: M.S. Computer Science (Data Science / ML) @ **George Mason University
 ### Stack
 `Python` · `PyTorch` · `scikit-learn` · `FAISS` · `Azure ML` · `MLflow` · `Playwright` · `SQL`
 
-### Featured repos
-Pinned below — start with **scratchGPT** (Transformer LLM from scratch) and the data / systems projects.
-
----
-
 Open to **Data Scientist**, **ML Engineer**, and **Applied AI** roles.
