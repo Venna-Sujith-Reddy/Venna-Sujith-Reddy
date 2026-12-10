@@ -1,8 +1,8 @@
 ### Hi, I'm Sujith Reddy Venna
 
-ML Engineer / Data Scientist. I build **ML surrogates**, **retrieval systems**, and **agentic GenAI**.
+ML Engineer, Software Engineer and Data Scientist. I build **ML surrogates**, **retrieval systems**, and **agentic GenAI**.
 
-Currently: M.S. Computer Science (Data Science / ML) @ **George Mason University** · previously Data Scientist @ **Lomaa**
+Currently: Research Intern, Machine Learning @ **George Mason University** · M.S. Computer Science (ML), GMU, May 2026 · previously Web Development and Applied ML @ **Looma AI**
 
 **Portfolio:** [venna-sujith-reddy.github.io/My-portfolio](https://venna-sujith-reddy.github.io/My-portfolio/)  
 **LinkedIn:** [linkedin.com/in/vennasujithreddy](https://www.linkedin.com/in/vennasujithreddy/)
@@ -29,4 +29,4 @@ Currently: M.S. Computer Science (Data Science / ML) @ **George Mason University
 ### Stack
 `Python` · `PyTorch` · `scikit-learn` · `FastAPI` · `C++` · `Docker` · `Terraform` · `FAISS` · `Azure ML` · `MLflow` · `SQL`
 
-Open to **Data Scientist**, **ML Engineer**, and **Applied AI** roles.
+Open to **ML Engineer**, **Software Engineer**, **Data Scientist**, and **Applied AI** roles.
