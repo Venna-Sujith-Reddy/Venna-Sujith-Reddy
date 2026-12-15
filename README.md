@@ -2,7 +2,9 @@
 
 ML Engineer, Software Engineer and Data Scientist. I build **ML surrogates**, **retrieval systems**, and **agentic GenAI**.
 
-Currently: Research Intern, Machine Learning @ **George Mason University** · M.S. Computer Science (ML), GMU, May 2026 · previously Web Development and Applied ML @ **Looma AI**
+Currently: Research Intern, Machine Learning and Quantum Materials @ **George Mason University**  
+Previously: Data Scientist Intern and Robotics Engineer Intern @ **George Mason University** · Software Engineer and Applied ML Engineer @ **Looma AI** (2022 to 2024)  
+Education: M.S. Computer Science (Machine Learning), George Mason, May 2026, **GPA 4.00** · B.Tech, JNTUH College of Engineering Hyderabad, 2024, **CGPA 3.80**
 
 **Portfolio:** [venna-sujith-reddy.github.io/My-portfolio](https://venna-sujith-reddy.github.io/My-portfolio/)  
 **LinkedIn:** [linkedin.com/in/vennasujithreddy](https://www.linkedin.com/in/vennasujithreddy/)
@@ -20,13 +22,17 @@ Currently: Research Intern, Machine Learning @ **George Mason University** · M.
 | [**vulnerability-detection-gnn**](https://github.com/Venna-Sujith-Reddy/vulnerability-detection-gnn) | Graph neural networks on code property graphs for C/C++ vulnerability detection | GMU CS 782 course project |
 | [**scratchGPT**](https://github.com/Venna-Sujith-Reddy/scratchGPT) | Transformer language model from scratch in PyTorch | |
 
+### Publications
+- First author, **"Gap-weighted diversity space for pool-based molecular screening and why the metric decides whether active learning helps"**, ChemRxiv preprint, 2026. [doi.org/10.26434/chemrxiv.15012588/v1](https://doi.org/10.26434/chemrxiv.15012588/v1)
+- Undergraduate research: **"Selective Scanning for Person of Interest Recognition"**, Macaw International Journal (MIJARCSE), Dec 2023. [Read the paper](https://www.macawpublications.com/Journals/index.php/MIJARCSE/article/view/8)
+
 ### What I work on
-- **Research**: ML surrogates for DFT chemistry (MolecularLens @ GMU)
+- **Research**: ML in place of costly DFT calculations for battery molecule discovery, with 45% fewer DFT runs from my active learning loop (MolecularLens @ GMU)
 - **GenAI**: Agentic RAG, grounded generation, multi-agent systems
 - **ML systems**: serving, monitoring, evaluation, experimentation
 - **From scratch**: Transformers, LSTM, SVM, autoencoders in NumPy/PyTorch
 
 ### Stack
-`Python` · `PyTorch` · `scikit-learn` · `FastAPI` · `C++` · `Docker` · `Terraform` · `FAISS` · `Azure ML` · `MLflow` · `SQL`
+`Python` · `SQL` · `Java` · `C++` · `JavaScript/TypeScript` · `PyTorch` · `scikit-learn` · `GNNs` · `Transformers` · `FastAPI` · `React` · `ROS` · `Docker` · `Terraform` · `AWS EC2` · `Linux` · `SLURM` · `Git`
 
 Open to **ML Engineer**, **Software Engineer**, **Data Scientist**, and **Applied AI** roles.
